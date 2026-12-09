@@ -18,7 +18,8 @@ photos:
     alt: ''
 videos: []
 storyPosition: before
-tags: []
+tags:
+  - lakwatsa
 ---
 
 We came to San Juan, La Union for a seminar, and I'll be honest, I didn't expect to be this impressed. Usually when it's a work or seminar trip, the hotel is just a place to sleep. Pero dito, parang mini vacation na rin talaga, hahaha.
