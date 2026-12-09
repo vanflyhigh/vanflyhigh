@@ -4,7 +4,7 @@ active: true
 date: 2026-12-09T21:37:00
 blocks: []
 photos:
-  - image: /images/uploads/20261209-village_collage-7c1ec7457f1d.webp
+  - image: /images/uploads/20261209-village_collage_transparent-c80cc91231ad.webp
     caption: ''
     alt: ''
 videos: []
