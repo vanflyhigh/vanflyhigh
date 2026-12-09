@@ -36,7 +36,8 @@ photos:
     alt: ''
 videos: []
 storyPosition: after
-tags: []
+tags:
+  - lakwatsa
 ---
 
 Let me start with the best part: our tickets were FREE, thanks to the Dept. of Tourism giveaway, hahaha. Best price ever, no complaints. Free entry, wristbands on, purple and green stamps on our arms, and we were set. We even parked the car, brought our folding chair, and made ourselves at home like it was our own backyard. Sulit na sulit!
